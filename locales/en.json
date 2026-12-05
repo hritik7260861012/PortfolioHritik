@@ -1,0 +1,469 @@
+{
+  "meta": {
+    "title": "Hritik Singh — Full Stack Java Developer",
+    "description": "Portfolio of Hritik Singh, a Computer Science Engineering student and aspiring Full Stack Java Developer building scalable web applications with Java, Spring Boot, React, and modern databases.",
+    "ogAlt": "Hritik Singh — Full Stack Developer, Java Developer, Software Engineer",
+    "jobTitle": "Full Stack Developer",
+    "locale": "en_IN"
+  },
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "mainNav": "Primary navigation",
+    "mobileNav": "Mobile navigation",
+    "socialLinks": "Social links",
+    "backToTop": "Back to top",
+    "externalLink": "Opens in a new tab",
+    "selectTheme": "Select color theme",
+    "selectLanguage": "Select language",
+    "switchToEnglish": "Switch to English",
+    "switchToHindi": "Switch to Hindi",
+    "copyEmail": "Copy email address",
+    "emailCopied": "Email address copied to clipboard",
+    "copyFailed": "Could not copy. Please select the email address manually.",
+    "loading": "Loading",
+    "scrollProgress": "Page scroll progress",
+    "projectPreview": "Interface preview for {project}",
+    "githubLive": "Live GitHub data",
+    "githubContribution": "{date}: {count} contributions",
+    "filterSkills": "Filter skills by category",
+    "filterProjects": "Filter projects by category",
+    "currentSection": "Current section",
+    "resumePdf": "Download resume as PDF",
+    "certificateOnFile": "Certificate on file",
+    "opensEmail": "Opens your email app",
+    "callsPhone": "Starts a phone call"
+  },
+  "common": {
+    "downloadResume": "Download Resume",
+    "viewProjects": "View My Projects",
+    "letsConnect": "Let's Connect",
+    "liveDemo": "Live Demo",
+    "sourceCode": "Source Code",
+    "verifyCredential": "Verify credential",
+    "viewProfile": "View GitHub Profile",
+    "viewAllRepos": "View all repositories",
+    "backHome": "Back to home",
+    "present": "Present",
+    "loading": "Loading…",
+    "retry": "Try again",
+    "sendMessage": "Send Message",
+    "sending": "Sending…",
+    "emailMeDirectly": "Email me directly",
+    "or": "or",
+    "all": "All",
+    "print": "Print",
+    "downloadPdf": "Download PDF",
+    "certificate": "Certificate",
+    "mockupBadge": "Original UI mockup",
+    "previewCaption": "Illustrative interface preview — not a live screenshot.",
+    "availableForWork": "Available for work",
+    "basedIn": "Based in India",
+    "openTo": "Open to remote & on-site roles"
+  },
+  "theme": {
+    "label": "Theme",
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  },
+  "language": {
+    "label": "Language",
+    "en": "EN",
+    "hi": "HI",
+    "english": "English",
+    "hindi": "हिन्दी"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "experience": "Experience",
+    "certifications": "Certifications",
+    "contact": "Contact",
+    "brandHome": "Hritik Singh — home"
+  },
+  "hero": {
+    "badge": "Open to Opportunities",
+    "greeting": "Hi, I'm",
+    "name": "Hritik Singh.",
+    "headlineTop": "Building digital experiences",
+    "headlineBottom": "that make an impact.",
+    "description": "I'm a Full Stack Developer passionate about Java, Spring Boot, React, and building scalable applications. I enjoy transforming complex problems into elegant digital solutions.",
+    "location": "India · Open to remote & on-site",
+    "scrollHint": "Scroll to explore",
+    "facts": {
+      "degree": "B.Tech CSE",
+      "role": "Full Stack Developer",
+      "location": "Based in India"
+    },
+    "code": {
+      "file": "PortfolioController.java",
+      "tab": "profile",
+      "terminal": "Build successful — ready to create.",
+      "status": "Available for opportunities"
+    },
+    "marqueeTitle": "Tools I build with",
+    "socialGithub": "GitHub",
+    "socialLinkedin": "LinkedIn",
+    "socialEmail": "Email"
+  },
+  "about": {
+    "eyebrow": "About",
+    "title": "More Than Just Code.",
+    "subtitle": "A developer who cares about the why behind the build.",
+    "paragraphs": [
+      "I'm Hritik Singh, a Computer Science Engineering student at Jagannath University. I enjoy developing full-stack applications, designing backend architectures, and exploring modern technologies.",
+      "My primary focus is Java Full Stack Development, particularly Core Java, Spring Boot, REST APIs, React, and database management.",
+      "I believe in continuous learning, practical implementation, and building technology that solves real-world problems."
+    ],
+    "cards": {
+      "education": {
+        "title": "Computer Science Engineering",
+        "description": "B.Tech CSE at Jagannath University, Jaipur."
+      },
+      "fullstack": {
+        "title": "Full Stack Development",
+        "description": "Java, Spring Boot, React, and relational databases."
+      },
+      "problemSolving": {
+        "title": "Problem Solving",
+        "description": "Turning requirements into clean, working systems."
+      },
+      "learning": {
+        "title": "Continuous Learning",
+        "description": "Exploring new tools and learning by building."
+      }
+    },
+    "profile": {
+      "focusLabel": "Core focus",
+      "focus": ["Java & Spring Boot", "REST API design", "React interfaces", "Database modelling"],
+      "locationLabel": "Location",
+      "location": "India",
+      "educationLabel": "Education",
+      "educationValue": "B.Tech CSE · 2023 – Present",
+      "statusLabel": "Status",
+      "statusValue": "Open to internships & full-time roles"
+    }
+  },
+  "skills": {
+    "eyebrow": "Technical Skills",
+    "title": "A toolkit built for real products.",
+    "subtitle": "From backend architecture to polished interfaces — these are the tools I use to ship working software.",
+    "filterLabel": "Filter skills by category",
+    "footnote": "No invented percentage bars — just tools I actively work with.",
+    "categories": {
+      "languages": {
+        "name": "Programming Languages",
+        "description": "The foundation for writing code and solving problems."
+      },
+      "backend": {
+        "name": "Backend",
+        "description": "Server-side logic, security, and APIs."
+      },
+      "frontend": {
+        "name": "Frontend",
+        "description": "Fast, clean, and responsive interfaces."
+      },
+      "database": {
+        "name": "Database",
+        "description": "Storing and querying data the right way."
+      },
+      "tools": {
+        "name": "Tools",
+        "description": "The everyday development workflow."
+      },
+      "core": {
+        "name": "Core CS",
+        "description": "Fundamentals behind reliable software."
+      }
+    },
+    "items": {
+      "java": "Object-oriented core language",
+      "python": "Scripting and data analysis",
+      "c": "Procedural programming fundamentals",
+      "cpp": "Structured and object-oriented C++",
+      "springboot": "Production-ready backend services",
+      "springmvc": "MVC-driven web applications",
+      "springsecurity": "Authentication and access control",
+      "restapi": "Clean, scalable API design",
+      "microservices": "Modular, independent services",
+      "websocket": "Real-time two-way communication",
+      "jwt": "Stateless, secure authentication",
+      "html": "Semantic, accessible markup",
+      "css": "Responsive, modern layouts",
+      "javascript": "Interactive web behaviour",
+      "react": "Component-driven interfaces",
+      "nextjs": "Full-stack React framework",
+      "typescript": "Type-safe JavaScript",
+      "tailwind": "Utility-first styling",
+      "mysql": "Relational database design",
+      "mongodb": "Document-based NoSQL storage",
+      "postgresql": "Robust object-relational database",
+      "git": "Version control and branching",
+      "github": "Code hosting and collaboration",
+      "maven": "Java builds and dependency management",
+      "vscode": "Everyday development environment",
+      "prisma": "Type-safe ORM and schema",
+      "oop": "Classes, objects, and design principles",
+      "dsa": "Foundations of efficient problem solving",
+      "mvc": "Clean server-side architecture",
+      "problemsolving": "Breaking problems into smaller parts",
+      "apiintegration": "Connecting frontends and backends"
+    }
+  },
+  "projects": {
+    "eyebrow": "Featured Projects",
+    "title": "Things I've Built.",
+    "subtitle": "Real projects. Practical solutions. Continuous improvement.",
+    "filters": {
+      "all": "All projects",
+      "nextjs": "Next.js",
+      "mern": "MERN"
+    },
+    "problemLabel": "Overview",
+    "featuresLabel": "Key features",
+    "stackLabel": "Tech stack",
+    "mockupLabel": "Original UI mockup",
+    "mockupNote": "Illustrative interface preview — not a live screenshot.",
+    "more": {
+      "title": "More work on GitHub",
+      "text": "These two projects are the featured builds. The rest of my experiments, practice projects, and open-source work live on GitHub.",
+      "cta": "Explore repositories"
+    },
+    "items": {
+      "collegefinder": {
+        "title": "CollegeFinder",
+        "tagline": "College Discovery & Decision Platform",
+        "description": "A college discovery platform designed to help students explore, compare, and make informed decisions about engineering colleges across India.",
+        "features": [
+          "45+ engineering colleges across India",
+          "Advanced search and filtering",
+          "Detailed college profiles",
+          "Rankings, ratings, courses, fees, and placement statistics",
+          "Side-by-side comparison of up to three colleges",
+          "Persistent state management",
+          "Authentication and saved colleges"
+        ]
+      },
+      "ats": {
+        "title": "ATS Resume Checker",
+        "tagline": "Resume Analysis Platform",
+        "description": "A full-stack MERN application that evaluates resumes against job descriptions and provides an ATS compatibility score.",
+        "features": [
+          "PDF and DOCX resume uploads",
+          "ATS compatibility score from 0–100",
+          "Keyword matching algorithm",
+          "Matched and missing keyword detection",
+          "Backend text extraction",
+          "REST API integration",
+          "Real-time analysis results"
+        ]
+      }
+    }
+  },
+  "experience": {
+    "eyebrow": "Experience",
+    "title": "Where I've learned by building.",
+    "subtitle": "Internships and team projects that turned theory into practical delivery.",
+    "responsibilities": "What I worked on",
+    "items": {
+      "zetheta": {
+        "role": "Frontend Developer Intern",
+        "company": "Zetheta",
+        "period": "2026",
+        "type": "Internship",
+        "bullets": [
+          "Developed a multi-step loan application system simulating a digital lending platform.",
+          "Built an 8-step dynamic loan application wizard.",
+          "Implemented complex form validations.",
+          "Developed real-time form data handling.",
+          "Improved application workflows."
+        ],
+        "tags": ["Frontend", "Forms", "Validation", "UX"]
+      },
+      "learnbuild": {
+        "role": "Data Analytics Intern",
+        "company": "Learn and Build",
+        "period": "July 2024 – August 2024",
+        "type": "Internship",
+        "bullets": [
+          "Performed data analysis using Python and Excel.",
+          "Created interactive dashboards using Power BI.",
+          "Generated actionable business insights."
+        ],
+        "tags": ["Python", "Excel", "Power BI"]
+      }
+    }
+  },
+  "education": {
+    "eyebrow": "Education",
+    "title": "Foundations and formal learning.",
+    "subtitle": "The academic base behind the practical work.",
+    "degree": "Bachelor of Technology (B.Tech)",
+    "field": "Computer Science and Engineering",
+    "university": "Jagannath University, Jaipur",
+    "location": "Jaipur, Rajasthan, India",
+    "period": "2023 – Present",
+    "status": "In progress",
+    "focusTitle": "Focus areas",
+    "focus": [
+      "Java Full Stack Development",
+      "Data Structures & Algorithms",
+      "Database Systems"
+    ]
+  },
+  "certifications": {
+    "eyebrow": "Certifications",
+    "title": "Certified. Still learning.",
+    "subtitle": "Courses and credentials that strengthen the fundamentals.",
+    "note": "Only publicly verifiable credential links are shown.",
+    "verify": "Verify credential",
+    "issuer": "Issuer",
+    "items": {
+      "ml": "Machine Learning with Artificial Intelligence",
+      "springdi": "Spring Framework Dependency Injection (DI)",
+      "java": "Java Training Complete Course for Java Beginners",
+      "python": "Python",
+      "security": "Introduction to Cybersecurity"
+    }
+  },
+  "achievements": {
+    "eyebrow": "Achievements",
+    "title": "Beyond the classroom.",
+    "subtitle": "Learning through teamwork, pressure, and new ideas.",
+    "badge": "Hackathon",
+    "items": {
+      "devsummit": {
+        "title": "DevSummit Hackathon",
+        "role": "Participant",
+        "year": "2026",
+        "description": "Worked with a team to explore new technical ideas and build under a tight deadline.",
+        "bullets": [
+          "Collaborated with team members.",
+          "Explored innovative technical ideas.",
+          "Worked on solutions under time constraints.",
+          "Improved teamwork and problem-solving skills."
+        ],
+        "tags": ["Teamwork", "Problem solving", "Innovation", "Time management"]
+      }
+    }
+  },
+  "github": {
+    "eyebrow": "GitHub Activity",
+    "title": "Built in public.",
+    "subtitle": "Live data from my GitHub profile — repositories, languages, and contributions.",
+    "stats": {
+      "repos": "Public repos",
+      "followers": "Followers",
+      "following": "Following",
+      "contributions": "Contributions"
+    },
+    "contributionsTitle": "Contribution activity",
+    "contributionsSummary": "{count} contributions in the last year",
+    "contributionsEmpty": "No contribution data to show yet.",
+    "activityTitle": "Recently updated repositories",
+    "languagesTitle": "Top languages by repository",
+    "reposCount": "{count} repos",
+    "liveLabel": "Live from GitHub",
+    "lastUpdated": "Updated {time}",
+    "loading": "Loading live GitHub data…",
+    "errorTitle": "Live GitHub data isn't available right now.",
+    "errorText": "GitHub's public API may be rate-limited. You can still explore the complete profile directly.",
+    "noDescription": "No description provided.",
+    "stars": "stars",
+    "forks": "forks",
+    "less": "Less",
+    "more": "More",
+    "contributionAria": "{date}: {count} contributions",
+    "repoAria": "Open repository {name}",
+    "profileAria": "Open Hritik Singh's GitHub profile"
+  },
+  "contact": {
+    "eyebrow": "Contact",
+    "title": "Have an Idea? Let's Build Something Great.",
+    "description": "I'm always interested in connecting with developers, recruiters, and people working on exciting ideas.",
+    "availability": "Open to internships & full-time opportunities",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "linkedinLabel": "LinkedIn",
+    "githubLabel": "GitHub",
+    "locationLabel": "Location",
+    "location": "India",
+    "copyEmail": "Copy email",
+    "copied": "Copied!",
+    "formTitle": "Send a message",
+    "formSubtitle": "Fill in the form or email me directly — I'll get back to you as soon as I can.",
+    "name": "Name",
+    "namePlaceholder": "Your name",
+    "email": "Email",
+    "emailPlaceholder": "you@example.com",
+    "subject": "Subject",
+    "subjectPlaceholder": "What would you like to talk about?",
+    "message": "Message",
+    "messagePlaceholder": "Tell me a little about your idea, role, or project…",
+    "required": "Required",
+    "privacyNote": "Your details are only used to reply to you.",
+    "successTitle": "Message sent successfully.",
+    "successText": "Thanks for reaching out. I'll reply as soon as I can.",
+    "errorTitle": "Message not sent.",
+    "errorGeneric": "Something went wrong while sending your message. Please try again or email me directly.",
+    "errorNotConfigured": "The contact form isn't connected in this deployment yet. Please email me directly.",
+    "rateLimited": "Too many messages have been sent. Please try again in a few minutes.",
+    "sendAnother": "Send another message",
+    "validation": {
+      "nameRequired": "Please enter your name.",
+      "nameShort": "Your name should be at least 2 characters.",
+      "emailRequired": "Please enter your email address.",
+      "emailInvalid": "Please enter a valid email address.",
+      "subjectRequired": "Please add a subject.",
+      "subjectShort": "The subject should be at least 3 characters.",
+      "messageRequired": "Please write a message.",
+      "messageShort": "Your message should be at least 20 characters.",
+      "messageLong": "Your message is too long. Please keep it under 5000 characters."
+    }
+  },
+  "footer": {
+    "tagline": "Building scalable web applications with Java, Spring Boot, and React.",
+    "quickLinks": "Quick links",
+    "elsewhere": "Elsewhere",
+    "resume": "Resume",
+    "rights": "All rights reserved.",
+    "builtWith": "Designed & built with Next.js, Tailwind CSS, and Motion.",
+    "madeIn": "Made in India",
+    "status": "Available for opportunities",
+    "navigate": "Navigate",
+    "connect": "Connect"
+  },
+  "notFound": {
+    "code": "404",
+    "title": "This page took a wrong turn.",
+    "text": "The page you're looking for doesn't exist or may have moved. Let's get you back on track.",
+    "home": "Back to home",
+    "contact": "Contact me",
+    "helpful": "Helpful links"
+  },
+  "resumePage": {
+    "metaTitle": "Resume — Hritik Singh",
+    "metaDescription": "Print-friendly resume for Hritik Singh, Full Stack Java Developer.",
+    "title": "Resume",
+    "note": "A print-friendly overview. The downloadable PDF is in English.",
+    "download": "Download PDF resume",
+    "print": "Print this page",
+    "back": "Back to portfolio",
+    "summaryTitle": "Summary",
+    "skillsTitle": "Technical skills",
+    "projectsTitle": "Selected projects",
+    "experienceTitle": "Experience",
+    "educationTitle": "Education",
+    "certificationsTitle": "Certifications",
+    "achievementsTitle": "Achievements",
+    "contactTitle": "Contact",
+    "languagesTitle": "Languages",
+    "englishLevel": "English — Professional working proficiency",
+    "hindiLevel": "Hindi — Native proficiency",
+    "updated": "Updated December 2026"
+  }
+}
