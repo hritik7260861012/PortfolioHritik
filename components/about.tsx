@@ -90,12 +90,11 @@ export function About() {
 
               <div className="relative flex items-start justify-between gap-4">
                 <div className="flex items-center gap-4">
-                  <div className="relative flex size-16 shrink-0 items-center justify-center overflow-hidden rounded-2xl border border-white/10 bg-[#0b0c12] shadow-[0_10px_30px_-12px_rgba(139,92,246,0.6)]">
-                    <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(139,92,246,0.55),transparent_60%),radial-gradient(circle_at_80%_90%,rgba(34,211,238,0.4),transparent_55%)]" />
-                    <span className="relative font-mono text-lg font-bold tracking-[-0.06em] text-white">
-                      HS
-                    </span>
-                  </div>
+                  <span
+                    aria-hidden="true"
+                    className="relative size-16 shrink-0 overflow-hidden rounded-2xl border border-white/10 bg-[#0b0c12] bg-cover bg-center shadow-[0_10px_30px_-12px_rgba(139,92,246,0.6)]"
+                    style={{ backgroundImage: "url(/icon.svg)" }}
+                  />
                   <div>
                     <p className="text-lg font-semibold tracking-[-0.02em] text-foreground">
                       Hritik Singh

@@ -71,10 +71,20 @@ This runs TypeScript, ESLint, and a production build in sequence.
 
 ```bash
 npm run assets   # favicon, SVG/PNG icons, Apple touch icon, OG image
-npm run resume   # two-page PDF at public/resume/Hritik-Singh-Resume.pdf
+npm run resume   # PDF at public/resume/Hritik-Singh-Resume.pdf
 ```
 
-The generated files are already committed to `public/` and `app/favicon.ico`, so a normal deploy does not need to run these scripts. Re-run them after changing the monogram, brand colours, OG copy, or resume content.
+To use your own files, drop them in `assets/` as `resume.pdf` and
+`profile.jpg` (square, face centered), then run:
+
+```bash
+npm run media    # copies the resume + rebuilds every icon/OG asset from your photo
+```
+
+See `assets/README.txt` for details. The generated files are already committed
+to `public/` and `app/favicon.ico`, so a normal deploy does not need to run
+these scripts. Re-run them after changing the photo, monogram, brand colours,
+OG copy, or resume content.
 
 ---
 

@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ResumeContent } from "@/components/resume-content";
+import { ResumeViewer } from "@/components/resume-viewer";
 import { getDictionary, defaultLocale } from "@/lib/i18n/config";
 
 const en = getDictionary(defaultLocale);
@@ -16,5 +16,5 @@ export const metadata: Metadata = {
 };
 
 export default function ResumePage() {
-  return <ResumeContent />;
+  return <ResumeViewer />;
 }

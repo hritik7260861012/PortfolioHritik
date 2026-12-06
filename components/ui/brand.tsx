@@ -1,20 +1,22 @@
 import Link from "next/link";
 import { cn } from "@/lib/utils";
 
+/**
+ * The mark is a single generated asset (`public/icon.svg`): the HS monogram by
+ * default, or the owner's photo after `npm run media` runs with `assets/profile.*`.
+ * Keeping one source of truth means the navbar, favicon, app icons and OG image
+ * never drift apart.
+ */
 export function LogoMark({ className }: { className?: string }) {
   return (
     <span
       className={cn(
-        "relative inline-flex size-9 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#0b0c12] shadow-[0_4px_18px_-6px_rgba(139,92,246,0.55)]",
+        "relative inline-flex size-9 shrink-0 overflow-hidden rounded-xl border border-white/10 bg-[#0b0c12] bg-cover bg-center shadow-[0_4px_18px_-6px_rgba(139,92,246,0.55)]",
         className,
       )}
+      style={{ backgroundImage: "url(/icon.svg)" }}
       aria-hidden="true"
-    >
-      <span className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,rgba(139,92,246,0.55),transparent_60%),radial-gradient(circle_at_80%_90%,rgba(34,211,238,0.38),transparent_55%)]" />
-      <span className="relative font-mono text-[12px] font-bold tracking-[-0.06em] text-white">
-        HS
-      </span>
-    </span>
+    />
   );
 }
 
